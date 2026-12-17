@@ -49,5 +49,15 @@ c++ -O3 -std=c++17 -pthread verify_c5_exact.cpp -o verify_c5_exact
 lean RamseyC5Audit.lean
 ```
 
+## Methodology, AI Disclosure & Acknowledgments
+
+In accordance with arXiv and standard mathematical research transparency conventions (where AI systems are transparently disclosed and credited rather than listed as co-authors, and the human author takes full scholarly responsibility):
+
+- **Human direction & authorship:** Pranav Bijwe conceived the research effort, designed the hybrid discovery-and-verification workflow, and assumes full responsibility for all claims in this repository.
+- **Exploratory search & candidate discovery:** **DeepSeek (`deepseek-v4.1-flash`)** (via OpenCode) built the fast C++ gradient/CRT optimization pipeline over weighted Cayley graphs on $\mathbb{Z}_2^k$ and discovered the $N = 512$ ($\mathbb{Z}_2^9$) all-same-character split improving upon $W'_{1024}$.
+- **Orchestration, independent zero-trust verification & formalization:** **Google Antigravity (Gemini / Neon)** orchestrated the search, conducted a blind first-principles audit of Even-Zohar & Feinstein's graphon definitions, authored the standalone 256-bit exact integer verifier (`verify_c5_exact.cpp`), stress-tested continuous optimization of $W'_{1024}$, and authored the self-contained Lean 4.37.0 formalization (`RamseyC5Audit.lean`).
+
+**Verification principle:** No claim in this repository relies on LLM authority. Every inequality is verified deterministically by exact 256-bit integer arithmetic (`~0.15s`) and the Lean 4.37.0 kernel (`~1s`).
+
 ## Reference
 - C. Even-Zohar and N. Feinstein, *Improved Constructions for Ramsey Multiplicities*, `arXiv:2612.16697v1` [math.CO], December 2026.
