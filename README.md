@@ -1,4 +1,4 @@
-# Ramsey Multiplicity $c_5$ — Certified Improved Upper Bound on $\mathbb{Z}_2^9$ ($N = 512$)
+# Ramsey multiplicity of $K_5$ using a weighted Cayley graph on $\mathbb{Z}_2^9$
 
 [![Lean 4.37.0](https://img.shields.io/badge/Lean-4.37.0%20(0%20sorry)-blue)](RamseyC5Audit.lean)
 [![Exact 256-bit C++](https://img.shields.io/badge/Verification-Exact%20256--bit%20Integer-brightgreen)](verify_c5_exact.cpp)
@@ -7,7 +7,11 @@
 **Author:** Pranav Bijwe  
 **Date:** December 17, 2026
 
-## Result
+## Benchmark context
+
+**18 December 2026.** The comparison below is with the particular construction of Even-Zohar and Feinstein. Stronger bounds for the unrestricted constant were public before this repository appeared. For example, the [13 December Palomar entry](https://palomar-registry.org/entry?id=PALOMAR-2026-12-13-000038&version=1) reports an upper bound below **0.001648779435**. The [Optimization Problems table for 89b](https://teorth.github.io/optimizationproblems/constants/89b.html) lists other constructions and their review status. Smaller upper bounds are stronger.
+
+## Comparison with the 1,024-part construction
 
 Following Chaim Even-Zohar and Noam Feinstein (*Improved Constructions for Ramsey Multiplicities*, `arXiv:2612.16697v1`, December 2026), we construct a **smaller** weighted Cayley graph $W_{512}$ on $\mathbb{Z}_2^9$ ($N = 512$, **half** the group size of Even-Zohar & Feinstein's $W'_{1024}$ on $\mathbb{Z}_2^{10}$) whose exact 5-clique Ramsey multiplicity strictly improves upon $W'_{1024}$ — and even strictly beats the continuous 3-parameter optimum of $W'_{1024}$:
 
